@@ -134,7 +134,7 @@ export default function LoginPage() {
           <p className="text-slate-600 text-sm text-center mt-6">
             Don’t have an account?{" "}
             <span
-              onClick={() => router.push("/auth/signup")}
+              onClick={() => router.push("/")}
               className="text-[#008080] font-medium cursor-pointer hover:underline"
             >
               Create account
